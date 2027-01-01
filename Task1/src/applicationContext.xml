@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+    http://www.springframework.org/schema/beans/spring-beans.xsd
+    http://www.springframework.org/schema/context
+    http://www.springframework.org/schema/context/spring-context.xsd">
+
+    <context:property-placeholder location="classpath:application.properties"/>
+    <!-- Define your beans here -->
+    <context:component-scan base-package="com.core"/>
+
+<!--    <bean id="EmailBean" class="com.core.notification.EmailNotificationService">-->
+
+<!--    </bean>-->
+<!--    <bean id="SmsBean" class="com.core.notification.SmsNotificationService">-->
+
+<!--    </bean>-->
+
+<!--    <bean id="UserService" class="com.core.user.UserService">-->
+<!--        <constructor-arg ref="EmailBean"/>-->
+<!--        <property name="username" value="${u.name}"/>-->
+<!--        <property name="age" value="${u.age}"/>-->
+<!--    </bean>-->
+
+<!--    <bean id="init"  init-method="init" destroy-method="destroy" class="com.core.user.UserService">-->
+<!--        <property name="username" value="${u.name}"/>-->
+<!--        <property name="age" value="${u.age}"/>-->
+<!--    </bean>-->
+
+<!--    <bean id="destroy" destroy-method="destroy" class="com.core.user.UserService">-->
+<!--        <property name="username" value="${u.name}"/>-->
+<!--        <property name="age" value="${u.age}"/>-->
+<!--    </bean>-->
+</beans>
+
+
+
+
+
